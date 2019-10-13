@@ -1,0 +1,5 @@
+**Mypets** é um aplicativo de rede social e e-commerce para petshops que surgiu como parte avaliativa da disciplina de Sistemas Distribuídos do curso de Sistemas de Informação da [Universidade Federal dos Vales do Jequitinhonha e Mucuri](http://ufvjm.edu.br), ministrada pelo [Prof. Alessandro Vivas](http://www.vivas.eng.br) durante o segundo período letivo de 2019.
+
+Este aplicativo tem fim didático e foi construído para abordar na prática os conceitos aprendidos em sala de aula relacionados a _web services_, API e interoperabilidade em Sistemas Distribuídos.
+
+Com Mypets, os usuários podem cadastrar seus animais e contratar os serviços da petshop. O aplicativo provê facilidade na customização desses serviços e do perfil dos usuários e animais. Os usuários podem ser administradores (responsáveis por gerenciar e customizar a plataforma), proprietários (donos de animais) e cuidadores (responsáveis por aceitar e atualizar o andamento de ordens de serviço). Mais de um perfil pode ser atribuído a um único usuário.
