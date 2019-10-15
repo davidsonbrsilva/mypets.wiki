@@ -1,19 +1,19 @@
-# Etapas de desenvolvimento
-## Modelagem
+## Etapas de desenvolvimento
+### Modelagem
 - Banco de dados conceitual
 - Especificação da API
 - Elaboração da interface e experiência do usuário
 
-## Codificação
+### Codificação
 - Banco de dados físico
 - Construção da API
 - Construção da interface e experiência do usuário
 
-## Testes
+### Testes
 - Testes de API
 - Testes de interface e experiência do usuário
 
-# Tecnologias e recursos
+## Tecnologias e recursos
 - Criador de interfaces e experiência do usuário Adobe XD
 - Computador com Sistema Operacional Windows 7/8/10, Linux ou MacOS
 - Servidor local de desenvolvimento do PHP
