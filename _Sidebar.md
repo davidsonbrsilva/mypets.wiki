@@ -1,9 +1,9 @@
-**[Visão Geral](https://github.com/davidsonbrsilva/mypets/wiki/Vis%C3%A3o-Geral)**
+**[Overview](https://github.com/davidsonbrsilva/mypets/wiki/Overview)**
 
-**[História](https://github.com/davidsonbrsilva/mypets/wiki/Hist%C3%B3ria)**
+**[History](https://github.com/davidsonbrsilva/mypets/wiki/History)**
 
-**[Planejamento](https://github.com/davidsonbrsilva/mypets/wiki/Planejamento)**
+**[Planning](https://github.com/davidsonbrsilva/mypets/wiki/Planning)**
  
 **[Api](https://github.com/davidsonbrsilva/mypets/wiki/Api)**
 
-**[Banco de Dados](https://github.com/davidsonbrsilva/mypets/wiki/Banco-de-Dados)**
+**[Database](https://github.com/davidsonbrsilva/mypets/wiki/Database)**
