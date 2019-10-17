@@ -1,6 +1,6 @@
 ## Especificação
 
-### Usuário
+### Usuários
 
 Acesso  | Verbo  |  Rota                        | Descrição
 --------|--------|------------------------------|----------
@@ -13,7 +13,7 @@ Público | GET    | /@{username}/animals         | Lista os animais do usuário 
 Privado | GET    | /@{username}/orders          | Lista as ordens de serviço do usuário especificado.
 Privado | GET    | /@{username}/orders/accepted | Lista as ordens de serviço do usuário
 
-### Animal
+### Animais
 
 Acesso  | Verbo  | Rota                         | Descrição
 --------|--------|------------------------------|----------
@@ -60,9 +60,7 @@ Privado | DELETE | /services/{id}               | Apaga o serviço especificado.
 Acesso  | Verbo  | Rota                         | Descrição
 --------|--------|------------------------------|----------
 Privado | GET    | /orders                      | Lista todas as ordens de serviço.
-Privado | GET    | /orders/open                 | Lista todas as ordens de serviço abertas.
-Privado | GET    | /orders/accepted             | Lista todas as ordens de serviço em execução.
-Privado | GET    | /orders/closed               | Lista todas as ordens de serviço encerradas.
+Privado | GET    | /orders/accepted             | Lista todas as ordens de serviço aceitas.
 Privado | POST   | /orders                      | Adiciona uma nova ordem de serviço.
 Privado | GET    | /orders/{id}                 | Lista a ordem de serviço especificada.
 Privado | PUT    | /orders/{id}                 | Atualiza a ordem de serviço especificada.
