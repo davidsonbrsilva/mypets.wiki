@@ -1,0 +1,1 @@
+This project is guarded under [MIT license](https://github.com/davidsonbrsilva/mypets/blob/master/LICENSE).
