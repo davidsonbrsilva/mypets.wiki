@@ -1,5 +1,5 @@
-## Modelo lógico
+## Logical model
 ![Logical Database](https://github.com/davidsonbrsilva/mypets/blob/master/docs/database/database-logical.svg)
 
-## Modelo físico
+## Phisical model
 ![Physical Database](https://github.com/davidsonbrsilva/mypets/blob/master/docs/database/database-physical.svg)
